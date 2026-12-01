@@ -1,0 +1,4 @@
+# app-ads.txt for FLUXBOUND. This file must be served from the ROOT of the website listed on your
+# Google Play / App Store page, e.g. https://mirzaasim2001.github.io/app-ads.txt
+# Replace pub-0000000000000000 with your AdMob publisher ID (AdMob > Settings > Account information).
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
